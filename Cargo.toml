@@ -17,7 +17,7 @@ appveyor = { repository = "samtay/so", branch = "master", service = "github" }
 travis-ci = { repository = "samtay/so", branch = "master" }
 
 [dev-dependencies]
-criterion = "0.3"
+criterion = "0.8"
 
 [[bench]]
 name = "html_parsing"
